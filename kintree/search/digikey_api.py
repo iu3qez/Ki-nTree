@@ -36,7 +36,7 @@ if not os.path.exists(os.environ['DIGIKEY_STORAGE_PATH']):
 
 def disable_api_logger():
     # Digi-Key API logger
-    logging.getLogger('digikey.v3.api').setLevel(logging.CRITICAL)
+    logging.getLogger('digikey.v4.api').setLevel(logging.CRITICAL)
     # Disable DEBUG
     logging.disable(logging.DEBUG)
 
